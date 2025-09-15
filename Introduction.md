@@ -1,4 +1,3 @@
-```md
 ## Clean Code for Game Development
 
 Most game developers would agree that you need **clean code** — code that is easy to read and efficient to maintain and reuse. Once your logic is functional, the process of **refactoring and cleaning up** begins.
@@ -44,5 +43,3 @@ Significant contributions were also made by:
 - **Peter Andreasen** — Senior Unity Engineer  
 - **Scott Bilas** — Senior Unity Engineer  
 - **Mihai Popescu** — Senior Unity Engineer
-```
-Would you like me to also add **syntax-highlighted code block examples** that demonstrate these clean code principles for Unity developers? That would make the wiki entry more practical.
